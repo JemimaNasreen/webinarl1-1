@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[Course Name] — Career Certification Program (Portfolio Sample)</title>
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy: rgb(15,39,68);
+  --navy-deep: rgb(7,26,45);
+  --cyan: rgb(8,145,178);
+  --cyan-light: rgb(36,199,231);
+  --bg-light: rgb(248,250,252);
+  --white: rgb(255,255,255);
+  --text-dark: rgb(15,39,68);
+  --text-body: rgb(71,85,105);
+  --text-mid: rgb(51,65,85);
+  --text-muted: rgb(100,116,139);
+  --border: rgb(226,232,240);
+  --good: rgb(22,163,74);
+  --bad: rgb(220,38,38);
+  --good-bg: rgb(220,252,231);
+  --bad-bg: rgb(254,226,226);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Poppins',sans-serif;color:var(--text-dark);}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px;}
+section{padding:90px 20px;}
+.center{text-align:center;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--cyan);color:#fff;font-weight:700;font-size:18px;
+  padding:16px 30px;border-radius:8px;border:none;cursor:pointer;text-decoration:none;
+  transition:transform .2s ease, background .2s ease;
+}
+.btn:hover{background:var(--navy);transform:translateY(-2px);}
+.tag{display:inline-block;color:var(--cyan);font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:15px;}
+.section-title{font-size:48px;font-weight:800;color:var(--navy);line-height:1.1;margin-bottom:15px;text-align:center;}
+.section-title span{color:var(--cyan);}
+.section-desc{text-align:center;max-width:800px;margin:0 auto 60px;color:var(--text-muted);font-size:19px;line-height:1.7;}
+
+/* PORTFOLIO BANNER */
+.portfolio-banner{background:var(--cyan-light);color:var(--navy);text-align:center;font-size:13px;font-weight:700;padding:8px;letter-spacing:.02em;}
+
+/* HERO */
+.hero{background:linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);color:#fff;padding:80px 30px;}
+.hero-container{max-width:1300px;margin:0 auto;display:flex;align-items:center;gap:60px;justify-content:space-between;}
+.hero-left{flex:1;}
+.hero-tag{display:inline-block;background:var(--cyan);padding:10px 18px;border-radius:8px;font-size:13px;letter-spacing:1px;font-weight:600;margin-bottom:25px;text-transform:uppercase;}
+.hero-heading{font-size:42px;line-height:1.2;font-weight:700;margin-bottom:20px;}
+.hero-heading .accent{color:var(--cyan-light);display:block;margin-top:10px;}
+.hero-copy{font-size:19px;line-height:1.8;color:rgb(208,221,234);margin-bottom:25px;}
+.hero-copy strong{color:var(--cyan-light);}
+.hero-features{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-bottom:35px;}
+.hero-feature{display:flex;align-items:center;gap:10px;font-size:17px;}
+.hero-feature::before{content:"✓";color:var(--cyan-light);font-weight:700;font-size:20px;}
+.hero-price{display:flex;align-items:center;border-radius:16px;overflow:hidden;max-width:550px;box-shadow:0 15px 40px rgba(0,0,0,.25);}
+.price-left{background:var(--cyan);padding:25px;flex:1;color:#fff;}
+.price-left small{display:block;font-size:12px;letter-spacing:1px;margin-bottom:6px;}
+.price-left h2{font-size:44px;font-weight:800;}
+.price-right{background:#fff;padding:25px;flex:1;color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;text-align:center;}
+.hero-right{flex:0 0 420px;position:relative;text-align:center;}
+.hero-avatar{width:100%;aspect-ratio:4/5;border-radius:24px;background:linear-gradient(135deg, var(--cyan), var(--navy));display:flex;align-items:center;justify-content:center;font-size:70px;font-weight:800;color:#fff;}
+.mentor-card-float{
+  margin-top:-40px;position:relative;z-index:2;background:#fff;color:var(--navy);
+  padding:22px;border-radius:18px;text-align:center;width:85%;margin-left:auto;margin-right:auto;
+  box-shadow:0 20px 50px rgba(0,0,0,.15);
+}
+.mentor-card-float h3{font-size:26px;}
+.mentor-card-float p{color:var(--text-muted);font-size:14px;margin-top:4px;}
+
+/* GAP SECTION */
+.gap-section{background:var(--bg-light);}
+.gap-wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;}
+.gap-left{background:#fff;border-radius:26px;padding:45px;box-shadow:0 20px 50px rgba(15,39,68,.08);border:1px solid var(--border);}
+.gap-label{display:inline-block;background:rgb(224,247,252);color:var(--cyan);padding:9px 16px;border-radius:50px;font-size:13px;font-weight:700;letter-spacing:1px;margin-bottom:18px;}
+.gap-title{font-size:42px;line-height:1.1;font-weight:800;margin-bottom:24px;}
+.gap-title span{color:var(--cyan);}
+.gap-text{font-size:18px;line-height:1.8;color:var(--text-mid);margin-bottom:18px;}
+.gap-question{background:linear-gradient(135deg, var(--navy), var(--cyan));color:#fff;padding:28px;border-radius:20px;margin:28px 0;font-size:28px;line-height:1.2;font-weight:800;text-align:center;}
+.gap-right{display:flex;flex-direction:column;gap:18px;}
+.pain-card{background:#fff;padding:24px 26px;border-radius:18px;box-shadow:0 15px 40px rgba(15,39,68,.07);border-left:5px solid var(--cyan);font-size:18px;line-height:1.6;color:var(--text-mid);}
+.pain-card strong{color:var(--navy);}
+.gap-final{background:var(--navy);color:#fff;padding:34px;border-radius:24px;}
+.gap-final h3{font-size:26px;margin-bottom:14px;}
+.gap-final p{font-size:18px;line-height:1.7;color:rgb(216,228,239);}
+.gap-final span{color:var(--cyan-light);font-weight:700;}
+
+/* BRIDGE / COMPARISON */
+.bridge-section{background:#fff;}
+.bridge-flow{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 120px 1fr;gap:30px;align-items:center;}
+.flow-card{background:#fff;border-radius:24px;padding:40px;box-shadow:0 20px 60px rgba(15,39,68,.08);border:1px solid var(--border);}
+.flow-card h3{font-size:26px;margin-bottom:25px;}
+.flow-item{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-size:18px;color:var(--text-mid);}
+.flow-item span{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;}
+.flow-item.good span{background:var(--good-bg);color:var(--good);}
+.flow-item.bad span{background:var(--bad-bg);color:var(--bad);}
+.flow-middle{text-align:center;}
+.gap-circle{width:110px;height:110px;border-radius:50%;background:linear-gradient(135deg, var(--cyan), var(--navy));display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;font-weight:800;margin:0 auto;}
+.flow-arrow{font-size:36px;color:var(--cyan);margin-top:18px;}
+.solution-box{max-width:1200px;margin:50px auto 0;background:linear-gradient(135deg, var(--navy), var(--navy-deep));color:#fff;border-radius:24px;padding:45px;text-align:center;}
+.solution-box h3{font-size:34px;margin-bottom:20px;}
+.solution-box p{max-width:850px;margin:0 auto;font-size:19px;line-height:1.8;color:rgb(216,228,239);}
+.solution-box strong{color:var(--cyan-light);}
+
+/* EMPLOYER SKILLS */
+.emp-section{background:var(--bg-light);}
+.emp-top{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:40% 60%;gap:40px;align-items:center;}
+.emp-avatar{width:100%;aspect-ratio:4/3;border-radius:20px;background:linear-gradient(135deg, var(--navy), var(--cyan));display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:800;color:#fff;}
+.emp-content h2{font-size:44px;line-height:1.1;margin-bottom:20px;}
+.emp-content h2 span{color:var(--cyan);}
+.emp-content p{font-size:19px;line-height:1.7;color:var(--text-body);margin-bottom:25px;}
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.skill-box{background:#fff;border-radius:18px;padding:22px 16px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.05);border:1px solid rgb(229,231,235);}
+.skill-number{width:38px;height:38px;background:var(--cyan);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-weight:700;}
+.skill-title{font-size:16px;font-weight:600;color:var(--navy);line-height:1.4;}
+.qa-box{max-width:1300px;margin:40px auto 0;background:var(--navy);border-radius:20px;padding:35px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;}
+.qa-box .question h3{font-size:30px;margin-bottom:10px;}
+.qa-box .question p{color:rgb(219,231,244);font-size:17px;}
+.qa-box .answer h3{font-size:28px;color:var(--cyan-light);margin-bottom:10px;}
+.qa-box .answer p{color:rgb(219,231,244);font-size:17px;line-height:1.7;}
+
+/* MENTOR INTRO */
+.mentor-intro-section{background:#fff;}
+.mentor-top{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:400px 1fr;gap:60px;align-items:center;}
+.mentor-photo-box{position:relative;}
+.mentor-photo-box .avatar-big{width:100%;aspect-ratio:1/1;border-radius:24px;background:linear-gradient(135deg, var(--cyan), var(--navy));display:flex;align-items:center;justify-content:center;font-size:70px;font-weight:800;color:#fff;box-shadow:0 25px 60px rgba(15,39,68,.12);}
+.mentor-badge{position:absolute;bottom:25px;left:25px;background:var(--navy);color:#fff;padding:18px 22px;border-radius:16px;font-size:16px;font-weight:600;}
+.mentor-name{font-size:44px;line-height:1;font-weight:800;margin-bottom:15px;}
+.mentor-role{font-size:18px;color:var(--text-muted);line-height:1.8;margin-bottom:25px;}
+.mentor-intro-text{font-size:18px;line-height:1.9;color:var(--text-body);margin-bottom:30px;}
+.expertise-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-bottom:0;}
+.expertise-card{background:var(--bg-light);padding:20px;border-radius:16px;border:1px solid var(--border);display:flex;align-items:center;gap:12px;}
+.expertise-icon{width:42px;height:42px;border-radius:12px;background:rgb(224,247,252);color:var(--cyan);display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;}
+.expertise-text{color:var(--navy);font-weight:600;font-size:15px;line-height:1.4;}
+.mentor-bottom-box{max-width:1200px;margin:50px auto 0;background:linear-gradient(135deg, var(--navy), var(--navy-deep));border-radius:24px;padding:40px;text-align:center;}
+.mentor-bottom-box h3{color:#fff;font-size:32px;margin-bottom:15px;}
+.mentor-bottom-box p{color:rgb(216,228,239);font-size:19px;line-height:1.8;max-width:850px;margin:0 auto;}
+.mentor-bottom-box span{color:var(--cyan-light);font-weight:700;}
+
+/* MENTOR AUTHORITY */
+.mentor-authority{background:#fff;}
+.mentor-profile{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:380px 1fr;gap:60px;align-items:center;}
+.mentor-circle{width:280px;height:280px;margin:0 auto;border-radius:50%;overflow:hidden;border:6px solid var(--cyan-light);box-shadow:0 25px 60px rgba(0,0,0,.25);background:linear-gradient(135deg, var(--cyan), var(--navy));display:flex;align-items:center;justify-content:center;font-size:64px;font-weight:800;color:#fff;}
+.mentor-details h2{font-size:44px;margin-bottom:10px;}
+.mentor-details h4{font-size:19px;color:var(--cyan);margin-bottom:25px;font-weight:600;}
+.mentor-details p{color:var(--text-body);font-size:18px;line-height:1.9;margin-bottom:30px;}
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+.pillar{background:var(--bg-light);border:1px solid var(--border);border-radius:20px;padding:26px;}
+.pillar h3{font-size:20px;margin-bottom:10px;}
+.pillar p{font-size:15px;color:var(--text-muted);line-height:1.7;}
+.mentor-quote-box{max-width:1200px;margin:50px auto 0;background:linear-gradient(135deg, var(--navy), var(--navy-deep));border-radius:24px;padding:45px;text-align:center;}
+.mentor-quote-box p{color:#fff;font-size:28px;line-height:1.5;font-weight:600;max-width:850px;margin:0 auto;}
+.mentor-quote-box span{color:var(--cyan-light);}
+
+/* CAREER BRIDGE STEPS */
+.career-bridge-section{background:var(--bg-light);}
+.roadmap{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:1fr 120px 1fr 120px 1fr;align-items:center;gap:10px;}
+.bridge-step{background:#fff;border-radius:28px;padding:40px;box-shadow:0 20px 60px rgba(15,39,68,.08);border:1px solid var(--border);min-height:400px;}
+.step-number{width:64px;height:64px;border-radius:50%;background:var(--cyan);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;margin-bottom:25px;}
+.bridge-step h3{font-size:30px;margin-bottom:20px;}
+.bridge-step p{color:var(--text-muted);font-size:16px;line-height:1.8;margin-bottom:10px;}
+.skill-list div{margin-top:20px;color:var(--navy);font-weight:600;margin-bottom:10px;}
+.arrow{text-align:center;font-size:56px;color:var(--cyan);font-weight:700;}
+.bridge-bottom-box{max-width:1300px;margin:70px auto 0;background:linear-gradient(135deg, var(--navy), var(--navy-deep));border-radius:30px;padding:50px;text-align:center;}
+.bridge-bottom-box h3{color:#fff;font-size:36px;margin-bottom:20px;}
+.bridge-bottom-box p{color:rgb(216,228,239);font-size:19px;line-height:1.9;max-width:900px;margin:0 auto;}
+.bridge-bottom-box span{color:var(--cyan-light);font-weight:700;}
+
+/* OUTCOMES */
+.outcomes-section{background:#fff;}
+.outcomes-main{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:400px 1fr;gap:60px;align-items:center;}
+.outcomes-avatar{width:100%;aspect-ratio:4/5;border-radius:24px;background:linear-gradient(135deg, var(--cyan), var(--navy));position:relative;}
+.outcomes-badge{position:absolute;bottom:20px;left:20px;background:var(--navy);color:#fff;padding:18px 22px;border-radius:18px;font-weight:600;box-shadow:0 15px 40px rgba(0,0,0,.15);}
+.after-card{background:var(--bg-light);border-radius:28px;padding:45px;border:1px solid var(--border);}
+.after-card h3{font-size:34px;margin-bottom:25px;}
+.after-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+.outcome{background:#fff;padding:20px;border-radius:16px;display:flex;gap:12px;align-items:flex-start;box-shadow:0 10px 25px rgba(15,39,68,.05);}
+.check{width:32px;height:32px;border-radius:50%;background:var(--cyan);color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-weight:700;}
+.outcome-text{color:var(--navy);font-weight:600;line-height:1.5;font-size:15px;}
+.future-note{margin-top:35px;background:linear-gradient(135deg, var(--navy), var(--navy-deep));border-radius:20px;padding:30px;}
+.future-note p{color:rgb(216,228,239);font-size:17px;line-height:1.8;}
+.future-note span{color:var(--cyan-light);font-weight:700;}
+
+/* MODULES */
+.learn-section{background:var(--bg-light);}
+.module{background:#fff;border-radius:28px;overflow:hidden;margin-bottom:35px;max-width:1300px;margin-left:auto;margin-right:auto;box-shadow:0 20px 60px rgba(15,39,68,.08);border:1px solid var(--border);}
+.module-wrap{display:grid;grid-template-columns:320px 1fr;align-items:center;}
+.module-avatar{height:100%;min-height:260px;background:linear-gradient(135deg, var(--cyan), var(--navy));display:flex;align-items:center;justify-content:center;color:#fff;font-size:44px;font-weight:800;}
+.module-content{padding:40px;}
+.module-no{color:var(--cyan);font-size:13px;font-weight:700;letter-spacing:2px;margin-bottom:10px;}
+.module-title{font-size:30px;font-weight:800;margin-bottom:22px;}
+.module-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+.topic{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--text-mid);}
+.topic::before{content:"✓";color:var(--cyan);font-weight:700;}
+
+/* FUTURE SECTION */
+.future-section{background:linear-gradient(135deg, var(--navy), var(--navy-deep));color:#fff;}
+.future-header{text-align:center;margin-bottom:70px;}
+.future-header .tag{color:var(--cyan-light);}
+.future-header h2{font-size:52px;font-weight:800;line-height:1.1;margin-bottom:20px;}
+.future-header p{max-width:800px;margin:0 auto;color:rgb(216,228,239);font-size:19px;line-height:1.9;}
+.future-transform{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 120px 1fr;gap:20px;align-items:center;}
+.future-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:30px;padding:40px;}
+.future-card h3{font-size:30px;margin-bottom:22px;}
+.future-card ul{list-style:none;}
+.future-card li{color:rgb(216,228,239);font-size:17px;margin-bottom:16px;line-height:1.7;}
+.future-card.today li::before{content:"✕ ";color:rgb(255,107,107);font-weight:700;}
+.future-card.tomorrow li::before{content:"✓ ";color:var(--cyan-light);font-weight:700;}
+.arrow-circle{width:90px;height:90px;border-radius:50%;background:var(--cyan-light);display:flex;align-items:center;justify-content:center;margin:0 auto;color:var(--navy);font-size:38px;font-weight:700;}
+.identity-box{max-width:1200px;margin:60px auto 0;background:#fff;border-radius:30px;padding:50px;text-align:center;}
+.identity-box h3{color:var(--text-muted);font-size:22px;margin-bottom:20px;font-weight:500;}
+.old-identity{color:rgb(239,68,68);font-size:28px;margin-bottom:22px;}
+.new-identity{color:var(--navy);font-size:36px;font-weight:800;line-height:1.4;}
+.new-identity .highlight{color:var(--cyan);}
+
+/* FAQ */
+.faq-section{background:var(--bg-light);}
+.faq-container{max-width:1000px;margin:0 auto;}
+.faq-item{background:#fff;border-radius:18px;margin-bottom:16px;overflow:hidden;border:1px solid var(--border);box-shadow:0 10px 25px rgba(15,39,68,.05);}
+.faq-item summary{cursor:pointer;padding:25px 30px;font-size:19px;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:"+";font-size:26px;color:var(--cyan);}
+.faq-item[open] summary::after{content:"−";}
+.faq-content{padding:0 30px 25px;color:var(--text-muted);line-height:1.9;font-size:16px;}
+.faq-item.highlight{background:linear-gradient(135deg, var(--cyan), var(--navy));}
+.faq-item.highlight summary{color:#fff;}
+.faq-item.highlight summary::after{color:#fff;}
+.faq-item.highlight .faq-content{color:rgb(229,244,250);}
+
+/* FINAL CTA */
+.final-cta{background:linear-gradient(135deg, var(--navy-deep), var(--navy));color:#fff;text-align:center;position:relative;overflow:hidden;}
+.final-container{max-width:1000px;margin:0 auto;position:relative;z-index:2;}
+.final-heading{font-size:22px;font-weight:500;letter-spacing:1px;margin-bottom:15px;color:#fff;}
+.final-title{font-size:52px;line-height:1.1;font-weight:800;margin-bottom:45px;}
+.final-title span{color:var(--cyan-light);}
+.final-benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-bottom:50px;}
+.final-benefit{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px;color:rgb(216,228,239);font-size:17px;}
+.final-message{font-size:30px;line-height:1.5;font-weight:700;margin-bottom:35px;}
+.final-price{font-size:60px;font-weight:800;color:var(--cyan-light);margin-bottom:25px;}
+.final-note{margin-top:25px;color:rgb(203,213,225);font-size:15px;line-height:1.8;}
+
+/* FINAL BAR */
+.final-bar{background:rgb(13,36,62);border-top:3px solid var(--cyan);padding:20px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;}
+.final-bar h2{font-size:22px;font-weight:600;color:#fff;}
+.final-bar .price-note{color:#fff;font-size:14px;margin-top:6px;}
+.final-bar .price-note strike{color:rgba(255,255,255,.5);}
+
+@media(max-width:1000px){
+  .hero-container{flex-direction:column;}
+  .hero-price{flex-direction:column;}
+  .hero-features{grid-template-columns:1fr;}
+  .gap-wrap,.emp-top,.mentor-top,.mentor-profile,.outcomes-main{grid-template-columns:1fr;}
+  .bridge-flow{grid-template-columns:1fr;}
+  .flow-middle{transform:rotate(90deg);}
+  .skills-grid{grid-template-columns:repeat(2,1fr);}
+  .qa-box{grid-template-columns:1fr;}
+  .expertise-grid,.pillars{grid-template-columns:1fr;}
+  .roadmap{grid-template-columns:1fr;}
+  .arrow{transform:rotate(90deg);}
+  .module-wrap{grid-template-columns:1fr;}
+  .module-avatar{min-height:200px;}
+  .module-grid{grid-template-columns:1fr;}
+  .future-transform{grid-template-columns:1fr;}
+  .arrow-circle{transform:rotate(90deg);}
+  .final-benefits{grid-template-columns:1fr;}
+  .section-title,.gap-title,.future-header h2,.final-title{font-size:34px;}
+}
+</style>
+</head>
+<body>
+
+<div class="portfolio-banner">PORTFOLIO SAMPLE — anonymized rebuild. Brand, mentor identity, photos &amp; product name replaced with placeholders.</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-container">
+    <div class="hero-left">
+      <div class="hero-tag">CERTIFIED [FIELD] &amp; COMPLIANCE PROFESSIONAL ([XXXX])</div>
+      <h1 class="hero-heading">Transform from a [Degree] graduate into a confident, job-ready [Field] Professional<span class="accent">With the practical skills employers actually hire for.</span></h1>
+      <p class="hero-copy">Your [Degree] degree opened the door.<br>Now it's time to become the person employers actually hire.</p>
+      <p class="hero-copy">Learn directly from <strong>[Mentor Name]</strong>, [Specialty] Specialist and Co-Founder of [Academy Name], and build the practical skills employers expect from Day One.</p>
+      <div class="hero-features">
+        <div class="hero-feature">14-Week Practical Training</div>
+        <div class="hero-feature">Internship Upon Successful Completion</div>
+        <div class="hero-feature">Job Referral Based On Performance</div>
+        <div class="hero-feature">Real Business Scenarios &amp; Industry Exposure</div>
+      </div>
+      <div class="hero-price">
+        <div class="price-left"><small>ENROLLMENT FEE</small><h2>₹[XX,XXX]</h2></div>
+        <div class="price-right">One-Time Payment<br>No Hidden Fees</div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-avatar">[M]</div>
+      <div class="mentor-card-float">
+        <h3>[Mentor Name]</h3>
+        <p>Co-Founder, [Academy Name]</p>
+        <p>[Specialty] Specialist</p>
+      </div>
+    </div>
+  </div>
+  <div class="center" style="margin-top:60px;"><a href="#" class="btn">Unlock Your [Field] Career</a></div>
+</section>
+
+<!-- GAP SECTION -->
+<section class="gap-section">
+  <div class="gap-wrap">
+    <div class="gap-left">
+      <div class="gap-label">THE REAL PROBLEM</div>
+      <h2 class="gap-title">You Did Everything <span>Right.</span></h2>
+      <p class="gap-text">You completed your [Degree]. You attended classes. You passed your exams. You earned your degree.</p>
+      <p class="gap-text">Yet you're still struggling to get the opportunities you expected.</p>
+      <div class="gap-question">"What am I missing?"</div>
+      <p class="gap-text">The truth is, your degree isn't the problem.</p>
+    </div>
+    <div class="gap-right">
+      <div class="pain-card">Maybe you've sent <strong>dozens of applications</strong> without hearing back.</div>
+      <div class="pain-card">Maybe interviews leave you feeling <strong>unprepared and unsure.</strong></div>
+      <div class="pain-card">Maybe you're already working — but <strong>not in the career you imagined.</strong></div>
+      <div class="pain-card">Or maybe you're watching classmates move ahead while you're still trying to figure out <strong>what comes next.</strong></div>
+      <div class="gap-final">
+        <h3>That's The Gap.</h3>
+        <p>Most graduates leave college with academic knowledge, while employers are looking for <span>practical execution.</span><br><br>And that's exactly why <span>[Course Name] exists.</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="center" style="margin-top:40px;"><a href="#" class="btn">Build A Career Employers Want</a></div>
+</section>
+
+<!-- BRIDGE / WHY CREATED -->
+<section class="bridge-section">
+  <div class="tag" style="display:block;text-align:center;">Why [Course Name] Was Created</div>
+  <h2 class="section-title">From Classroom To Workplace</h2>
+  <p class="section-desc">Every year, thousands of graduates leave college believing they're ready for work. Then reality hits. Employers expect practical skills that most students were never taught.</p>
+  <div class="bridge-flow">
+    <div class="flow-card">
+      <h3>🎓 College Teaches</h3>
+      <div class="flow-item good"><span>✓</span>Core Concepts</div>
+      <div class="flow-item good"><span>✓</span>Subject Theory</div>
+      <div class="flow-item good"><span>✓</span>Exams &amp; Assignments</div>
+      <div class="flow-item good"><span>✓</span>Academic Knowledge</div>
+      <div class="flow-item good"><span>✓</span>Degree Completion</div>
+    </div>
+    <div class="flow-middle">
+      <div class="gap-circle">THE GAP</div>
+      <div class="flow-arrow">➜</div>
+    </div>
+    <div class="flow-card">
+      <h3>🏢 Employers Expect</h3>
+      <div class="flow-item bad"><span>?</span>Practical Execution</div>
+      <div class="flow-item bad"><span>?</span>Industry Workflows</div>
+      <div class="flow-item bad"><span>?</span>Reconciliation &amp; Reporting</div>
+      <div class="flow-item bad"><span>?</span>Working Software Tools</div>
+      <div class="flow-item bad"><span>?</span>Client Communication</div>
+    </div>
+  </div>
+  <div class="solution-box">
+    <h3>Why [Course Name] Exists</h3>
+    <p>After working closely with businesses and observing what employers actually expect from entry-level hires, <strong>[Mentor Name]</strong> noticed the same pattern repeatedly: Good students. Good intentions. Strong theoretical knowledge. But very little practical exposure.<br><strong>[Course Name] was created to bridge that gap and help graduates move from classroom knowledge to workplace confidence.</strong></p>
+  </div>
+  <div class="center" style="margin-top:40px;"><a href="#" class="btn">Build Industry-Ready Expertise</a></div>
+</section>
+
+<!-- EMPLOYER SKILLS -->
+<section class="emp-section">
+  <div class="emp-top">
+    <div class="emp-avatar">[E]</div>
+    <div class="emp-content">
+      <h2>WHAT EMPLOYERS <span>ACTUALLY WANT</span></h2>
+      <p>Most employers don't hire based on marks alone. They hire people who can contribute from Day One.</p>
+      <div class="skills-grid">
+        <div class="skill-box"><div class="skill-number">01</div><div class="skill-title">Core Entries &amp; Documentation</div></div>
+        <div class="skill-box"><div class="skill-number">02</div><div class="skill-title">Reconciliation Processes</div></div>
+        <div class="skill-box"><div class="skill-number">03</div><div class="skill-title">Regulatory Filing Basics</div></div>
+        <div class="skill-box"><div class="skill-number">04</div><div class="skill-title">Process Tracking &amp; Records</div></div>
+        <div class="skill-box"><div class="skill-number">05</div><div class="skill-title">Spreadsheet Reconciliation</div></div>
+        <div class="skill-box"><div class="skill-number">06</div><div class="skill-title">Vendor &amp; Client Management</div></div>
+        <div class="skill-box"><div class="skill-number">07</div><div class="skill-title">Compliance Documentation</div></div>
+        <div class="skill-box"><div class="skill-number">08</div><div class="skill-title">Professional Communication</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="qa-box">
+    <div class="question"><h3>The Question Is:</h3><p>How many of these were actually taught in your degree program?</p></div>
+    <div class="answer"><h3>That's Where [Course Name] Makes The Difference.</h3><p>Most graduates leave college with academic knowledge. Employers expect practical execution. That's where most graduates struggle.</p></div>
+  </div>
+  <div class="center" style="margin-top:40px;"><a href="#" class="btn">Enroll &amp; Begin Learning</a></div>
+</section>
+
+<!-- MENTOR INTRO -->
+<section class="mentor-intro-section">
+  <div class="mentor-top">
+    <div class="mentor-photo-box">
+      <div class="avatar-big">[M]</div>
+      <div class="mentor-badge">Industry Practitioner<br>&amp; Mentor</div>
+    </div>
+    <div>
+      <div class="tag">Meet Your Lead Mentor</div>
+      <div class="mentor-name">[Mentor Name]</div>
+      <div class="mentor-role">Co-Founder, [Academy Name]<br>[Specialty] Specialist<br>[Tools/Systems] Expert</div>
+      <div class="mentor-intro-text">Most training programs are taught from textbooks.<br><br>[Mentor Name] teaches from real business experience. Over the years, they have worked extensively across operations, compliance systems, audit support and business process areas.</div>
+      <div class="expertise-grid">
+        <div class="expertise-card"><div class="expertise-icon">✓</div><div class="expertise-text">Regulatory Compliance</div></div>
+        <div class="expertise-card"><div class="expertise-icon">✓</div><div class="expertise-text">Core Operations</div></div>
+        <div class="expertise-card"><div class="expertise-icon">✓</div><div class="expertise-text">Audit Support</div></div>
+        <div class="expertise-card"><div class="expertise-icon">✓</div><div class="expertise-text">Cloud-Based Systems</div></div>
+        <div class="expertise-card"><div class="expertise-icon">✓</div><div class="expertise-text">Documentation Standards</div></div>
+        <div class="expertise-card"><div class="expertise-icon">✓</div><div class="expertise-text">Business Process Design</div></div>
+        <div class="expertise-card"><div class="expertise-icon">✓</div><div class="expertise-text">Systems Implementation</div></div>
+        <div class="expertise-card"><div class="expertise-icon">✓</div><div class="expertise-text">Professional Practice Management</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="mentor-bottom-box">
+    <h3>More Than A Trainer</h3>
+    <p>More importantly, [Mentor Name] understands the exact challenges graduates face when transitioning from <span>college to career.</span><br><br>That's why [Course Name] isn't designed to teach theory alone. It's designed to help students become confident, workplace-ready professionals.</p>
+  </div>
+</section>
+
+<!-- MENTOR AUTHORITY -->
+<section class="mentor-authority">
+  <div class="tag" style="display:block;text-align:center;">Meet Your Lead Mentor</div>
+  <h2 class="section-title">Learn From Someone Who Has Actually Done The Work</h2>
+  <p class="section-desc">Most training programs are taught from textbooks. [Mentor Name] teaches from real business experience.</p>
+  <div class="mentor-profile">
+    <div class="mentor-circle">[M]</div>
+    <div class="mentor-details">
+      <h2>[Mentor Name]</h2>
+      <h4>Co-Founder, [Academy Name]<br>[Specialty] Specialist</h4>
+      <p>Over the years, [Mentor Name] has worked extensively across core operations, regulatory compliance, audit support, cloud-based systems and business process design.<br>More importantly, they understand the exact challenges graduates face when transitioning from college to career.</p>
+      <div class="pillars">
+        <div class="pillar"><h3>Core Operations</h3><p>Real-world workflows, documentation and process fundamentals.</p></div>
+        <div class="pillar"><h3>Compliance</h3><p>Regulatory filing, documentation and practical execution.</p></div>
+        <div class="pillar"><h3>Cloud Systems</h3><p>Digital tools, implementation and process automation.</p></div>
+        <div class="pillar"><h3>Process &amp; Audit</h3><p>Business process design, audit support and professional best practices.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="mentor-quote-box">
+    <p>"Most training programs teach <span>theory</span>.<br>[Course Name] helps you learn <span>how things actually work inside businesses.</span>"</p>
+  </div>
+  <div class="center" style="margin-top:40px;"><a href="#" class="btn">Become Job Ready</a></div>
+</section>
+
+<!-- CAREER BRIDGE STEPS -->
+<section class="career-bridge-section">
+  <div class="tag" style="display:block;text-align:center;">The [Course Name] Career Bridge</div>
+  <h2 class="section-title">More Than A Course</h2>
+  <p class="section-desc">Most training programs stop after teaching. [Course Name] goes one step further.</p>
+  <div class="roadmap">
+    <div class="bridge-step">
+      <div class="step-number">1</div>
+      <h3>Learn</h3>
+      <p>Build practical workplace skills through structured training built around real business scenarios.</p>
+      <div class="skill-list">
+        <div>✓ Core Skills</div><div>✓ Compliance</div><div>✓ Tools &amp; Software</div><div>✓ Documentation</div><div>✓ Professional Communication</div>
+      </div>
+    </div>
+    <div class="arrow">➜</div>
+    <div class="bridge-step">
+      <div class="step-number">2</div>
+      <h3>Internship</h3>
+      <p>Upon successful completion, you'll receive an internship opportunity.</p>
+      <p>This is where classroom learning becomes workplace experience.</p>
+      <p>You'll gain exposure to actual industry workflows.</p>
+    </div>
+    <div class="arrow">➜</div>
+    <div class="bridge-step">
+      <div class="step-number">3</div>
+      <h3>Job Referral</h3>
+      <p>Students who perform well during their internship become eligible for employer referrals.</p>
+      <p>This is not a placement guarantee.</p>
+      <p>It's a genuine introduction based on your demonstrated performance and work ethic.</p>
+    </div>
+  </div>
+  <div class="bridge-bottom-box">
+    <h3>Why This Matters</h3>
+    <p>Most employers trust <span>proven capability</span> more than certificates alone.<br>That's why [Course Name] focuses on helping you move from <span>learning → experience → opportunity.</span></p>
+  </div>
+</section>
+
+<!-- OUTCOMES -->
+<section class="outcomes-section">
+  <div class="tag" style="display:block;text-align:center;">After [Course Name]</div>
+  <h2 class="section-title">What You'll Be Able To Do</h2>
+  <p class="section-desc">By the end of the program, you'll have practical workplace skills that employers actually expect.</p>
+  <div class="outcomes-main">
+    <div class="outcomes-avatar">
+      <div class="outcomes-badge">From Graduate<br>To Job-Ready Professional</div>
+    </div>
+    <div class="after-card">
+      <h3>Your New Skill Set</h3>
+      <div class="after-grid">
+        <div class="outcome"><div class="check">✓</div><div class="outcome-text">Handle core entries confidently</div></div>
+        <div class="outcome"><div class="check">✓</div><div class="outcome-text">Understand end-to-end workflows</div></div>
+        <div class="outcome"><div class="check">✓</div><div class="outcome-text">Perform compliance-related tasks</div></div>
+        <div class="outcome"><div class="check">✓</div><div class="outcome-text">Handle reconciliation processes</div></div>
+        <div class="outcome"><div class="check">✓</div><div class="outcome-text">Work with industry software tools</div></div>
+        <div class="outcome"><div class="check">✓</div><div class="outcome-text">Understand regulatory requirements</div></div>
+        <div class="outcome"><div class="check">✓</div><div class="outcome-text">Communicate professionally in workplace environments</div></div>
+        <div class="outcome"><div class="check">✓</div><div class="outcome-text">Approach interviews with greater confidence</div></div>
+      </div>
+      <div class="future-note">
+        <p>You're no longer competing as <span>"just another graduate."</span> You're presenting yourself as a professional who understands how the field actually works.</p>
+      </div>
+    </div>
+  </div>
+  <div class="center" style="margin-top:40px;"><a href="#" class="btn">Enroll In [Course Name] Today</a></div>
+</section>
+
+<!-- MODULES -->
+<section class="learn-section">
+  <div class="tag" style="display:block;text-align:center;">What You Will Learn</div>
+  <h2 class="section-title">The Skills Employers Actually Pay For</h2>
+  <p class="section-desc">A practical curriculum designed around real industry and workplace requirements.</p>
+
+  <div class="module">
+    <div class="module-wrap">
+      <div class="module-avatar">01</div>
+      <div class="module-content">
+        <div class="module-no">MODULE 01</div>
+        <div class="module-title">Foundations &amp; Execution</div>
+        <div class="module-grid">
+          <div class="topic">Core Entries</div><div class="topic">Ledger &amp; Records</div>
+          <div class="topic">Reporting Basics</div><div class="topic">Transaction Processing</div>
+          <div class="topic">Reconciliation</div><div class="topic">Vendor &amp; Client Management</div>
+          <div class="topic">Summary Statements</div><div class="topic">Reporting Fundamentals</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="module">
+    <div class="module-wrap">
+      <div class="module-avatar">02</div>
+      <div class="module-content">
+        <div class="module-no">MODULE 02</div>
+        <div class="module-title">Regulatory &amp; Compliance Execution</div>
+        <div class="module-grid">
+          <div class="topic">Regulatory Structure</div><div class="topic">Classification Codes</div>
+          <div class="topic">Rate Categories</div><div class="topic">Credit Processing</div>
+          <div class="topic">Documentation</div><div class="topic">Filing — Type A</div>
+          <div class="topic">Filing — Type B</div><div class="topic">Reconciliation</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="module">
+    <div class="module-wrap">
+      <div class="module-avatar">03</div>
+      <div class="module-content">
+        <div class="module-no">MODULE 03</div>
+        <div class="module-title">Spreadsheet Skills For The Field</div>
+        <div class="module-grid">
+          <div class="topic">SUM</div><div class="topic">Conditional Functions</div>
+          <div class="topic">Lookup Functions</div><div class="topic">Advanced Lookup</div>
+          <div class="topic">Data Cleaning</div><div class="topic">Reconciliation Sheets</div>
+          <div class="topic">Tracking Systems</div><div class="topic">Credit Tracking</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="module">
+    <div class="module-wrap">
+      <div class="module-avatar">04</div>
+      <div class="module-content">
+        <div class="module-no">MODULE 04</div>
+        <div class="module-title">Compliance &amp; Workplace Skills</div>
+        <div class="module-grid">
+          <div class="topic">Deduction Basics</div><div class="topic">Statutory Forms</div>
+          <div class="topic">Computation Basics</div><div class="topic">Statutory Benefits</div>
+          <div class="topic">Registration Processes</div><div class="topic">Professional Email Drafting</div>
+          <div class="topic">Client Communication</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="center" style="margin-top:40px;"><a href="#" class="btn">Unlock All Modules</a></div>
+</section>
+
+<!-- FUTURE -->
+<section class="future-section">
+  <div class="future-header">
+    <div class="tag">Imagine One Year From Now</div>
+    <h2>The Future Version Of You</h2>
+    <p>[Course Name] isn't just about learning a skill. It's about becoming the kind of professional employers trust, respect and want to hire.</p>
+  </div>
+  <div class="future-transform">
+    <div class="future-card today">
+      <h3>Today</h3>
+      <ul>
+        <li>Unsure about your career direction</li>
+        <li>Worried about practical interview questions</li>
+        <li>Limited workplace exposure</li>
+        <li>Only theoretical knowledge</li>
+        <li>Competing with thousands of graduates</li>
+      </ul>
+    </div>
+    <div class="center"><div class="arrow-circle">➜</div></div>
+    <div class="future-card tomorrow">
+      <h3>One Year From Now</h3>
+      <ul>
+        <li>Confident introducing yourself professionally</li>
+        <li>Prepared for practical interviews</li>
+        <li>Internship experience on your resume</li>
+        <li>Understanding real business workflows</li>
+        <li>Job-ready industry professional</li>
+      </ul>
+    </div>
+  </div>
+  <div class="identity-box">
+    <h3>Instead Of Saying...</h3>
+    <div class="old-identity">"I completed [Degree]."</div>
+    <h3>You'll Be Able To Say...</h3>
+    <div class="new-identity">"I Am A <span class="highlight">[Field] &amp; Compliance Professional</span>."</div>
+    <div style="margin-top:30px;"><a href="#" class="btn">Start My Success Story</a></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="tag" style="display:block;text-align:center;">Frequently Asked Questions</div>
+  <h2 class="section-title">Before You Enroll</h2>
+  <p class="section-desc">Here are answers to the most common questions students ask before joining [Course Name].</p>
+  <div class="faq-container">
+    <details class="faq-item"><summary>I already completed my degree. Is this still useful?</summary><div class="faq-content">Absolutely. In fact, the program was specifically designed for graduates who want practical skills employers expect but colleges rarely teach.</div></details>
+    <details class="faq-item"><summary>I'm currently working in an unrelated role. Can I switch?</summary><div class="faq-content">Yes. Many graduates enter unrelated jobs because they never received practical training. [Course Name] helps bridge that gap.</div></details>
+    <details class="faq-item"><summary>I'm in my final year. Should I join now?</summary><div class="faq-content">Yes. Learning these practical skills before graduation gives you a significant advantage when applying for internships and jobs.</div></details>
+    <details class="faq-item"><summary>Do I need prior experience?</summary><div class="faq-content">No. The program starts from fundamentals and gradually builds practical knowledge and workplace confidence.</div></details>
+    <details class="faq-item"><summary>How does the internship work?</summary><div class="faq-content">Students who successfully complete the program become eligible for internship opportunities that provide real workplace exposure.</div></details>
+    <details class="faq-item"><summary>How does the referral process work?</summary><div class="faq-content">Students who demonstrate strong performance during their internship become eligible for employer referrals based on merit and performance.</div></details>
+    <details class="faq-item highlight"><summary>Is ₹[XX,XXX] worth it?</summary><div class="faq-content">Many graduates spend months — or even years — trying to figure out what employers actually expect.<br><br>[Course Name] provides a structured path to develop practical skills, gain workplace exposure and build professional confidence.</div></details>
+  </div>
+  <div class="center" style="margin-top:40px;"><a href="#" class="btn">Begin Your Career Transformation</a></div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="final-container">
+    <div class="final-heading">YOUR DEGREE GOT YOU THIS FAR.</div>
+    <h2 class="final-title">NOW BUILD THE SKILLS THAT<br><span>TAKE YOU FURTHER.</span></h2>
+    <div class="final-benefits">
+      <div class="final-benefit">✓ 14 Weeks Of Practical Training</div>
+      <div class="final-benefit">✓ Internship Opportunity</div>
+      <div class="final-benefit">✓ Job Referral Path Based On Performance</div>
+      <div class="final-benefit">✓ Guidance From An Industry Practitioner</div>
+    </div>
+    <div class="final-message">Become The [Field] Professional Employers Want To Hire.</div>
+    <div class="final-price">₹[XX,XXX]</div>
+    <a href="#" class="btn">Invest In Your Career Today</a>
+    <div class="final-note">Internship Included Upon Successful Completion<br>Referral Based On Performance</div>
+  </div>
+</section>
+
+<!-- FINAL BAR -->
+<div class="final-bar">
+  <div>
+    <h2>Turn Your Degree Into a Successful Career</h2>
+    <div class="price-note">Limited Time Offer &nbsp;₹[XX,XXX] <strike>₹[XX,XXX]</strike></div>
+  </div>
+  <a href="#" class="btn">Invest In Your Career Today</a>
+</div>
+
+</body>
+</html>
